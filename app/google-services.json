@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "227835503684",
+    "project_id": "librix-81253",
+    "storage_bucket": "librix-81253.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227835503684:android:ccb9c3184eb9738472c811",
+        "android_client_info": {
+          "package_name": "mx.com.virtualhand.LibriX"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "227835503684-4taf4d3d9b4p784uds3c92fsu6u4fin5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mx.com.virtualhand.LibriX",
+            "certificate_hash": "efae15d3f62b7198a74afc70837f11255aaf663b"
+          }
+        },
+        {
+          "client_id": "227835503684-pu3arudvv11e1is6o5g6iv94mkq07nva.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYMW9pICCEnQyT-4k1Gktu0fG_7c8BDfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "227835503684-pu3arudvv11e1is6o5g6iv94mkq07nva.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
