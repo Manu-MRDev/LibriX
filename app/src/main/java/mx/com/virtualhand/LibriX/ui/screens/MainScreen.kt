@@ -89,7 +89,7 @@ fun MainScreen(
             AlertDialog(
                 onDismissRequest = { showInfoDialog = false },
                 title = { Text("Información") },
-                text = { Text("Desarrollado por: Germán Ramírez Martínez\nVersión 1.0\nUPP") },
+                text = { Text("Desarrollado por: ") },
                 confirmButton = {
                     TextButton(onClick = { showInfoDialog = false }) { Text("OK") }
                 }
